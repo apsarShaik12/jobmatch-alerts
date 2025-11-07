@@ -1,0 +1,216 @@
+# --------------------
+# Programming Languages
+# --------------------
+python
+java
+c
+c++
+c#
+javascript
+typescript
+go
+rust
+ruby
+kotlin
+swift
+scala
+r
+php
+perl
+matlab
+dart
+objective-c
+bash
+shell
+powershell
+
+# --------------------
+# Web Development
+# --------------------
+html
+css
+sass
+less
+react
+angular
+vue
+next.js
+nuxt.js
+svelte
+ember
+jquery
+bootstrap
+tailwind
+django
+flask
+spring
+spring boot
+node.js
+express
+fastapi
+graphql
+rest api
+soap
+
+# --------------------
+# Mobile Development
+# --------------------
+android
+ios
+flutter
+react native
+xamarin
+ionic
+cordova
+
+# --------------------
+# Databases
+# --------------------
+mysql
+postgresql
+sqlite
+mongodb
+redis
+cassandra
+oracle
+sql server
+mariadb
+elasticsearch
+dynamodb
+couchdb
+firebase
+neo4j
+snowflake
+bigquery
+redshift
+
+# --------------------
+# DevOps / Infra
+# --------------------
+aws
+azure
+gcp
+docker
+kubernetes
+jenkins
+ansible
+terraform
+puppet
+chef
+vagrant
+linux
+unix
+windows server
+apache
+nginx
+cloudflare
+git
+github
+gitlab
+bitbucket
+circleci
+travisci
+
+# --------------------
+# Testing / QA
+# --------------------
+selenium
+cypress
+jest
+mocha
+chai
+junit
+pytest
+robot framework
+karma
+postman
+playwright
+
+# --------------------
+# Data / AI / ML
+# --------------------
+machine learning
+deep learning
+artificial intelligence
+ai
+ml
+tensorflow
+keras
+pytorch
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+nlp
+huggingface
+transformers
+openai
+chatgpt
+langchain
+data analysis
+data science
+big data
+etl
+spark
+hadoop
+airflow
+databricks
+kafka
+rabbitmq
+
+# --------------------
+# Security
+# --------------------
+cybersecurity
+ethical hacking
+penetration testing
+metasploit
+wireshark
+firewall
+ids
+ips
+siem
+splunk
+burp suite
+
+# --------------------
+# Cloud / Infra Keywords
+# --------------------
+serverless
+microservices
+api gateway
+lambda
+s3
+ec2
+iam
+cloudformation
+amplify
+cloudfront
+
+# --------------------
+# Project / Workflow Tools
+# --------------------
+jira
+confluence
+trello
+slack
+asana
+monday.com
+notion
+zapier
+
+# --------------------
+# Misc
+# --------------------
+ci/cd
+devops
+site reliability engineering
+sre
+blockchain
+web3
+solidity
+ethereum
+smart contracts
+nft
+cryptocurrency
